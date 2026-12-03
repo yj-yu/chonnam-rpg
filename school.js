@@ -245,3 +245,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ["lib", "중앙도서관", "Central Library", "중앙도서관", null, 3.5],
   ["maru2", "제2학생마루", "Student Hall 2", "제2학생마루", null, 3.5]
 ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["상추튀김", "Lettuce-wrapped fritters", "🥬", 1.16, 120], ["애호박찌개", "Zucchini stew", "🍲", 1.12, 180]];
