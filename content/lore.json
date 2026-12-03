@@ -1,0 +1,94 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "봉지 물가 산책길 한 바퀴 돌면 머리가 좀 맑아져요.",
+   "en": "One lap around Bongji pond and my head feels clearer."
+  },
+  {
+   "t": "용봉탑 꼭대기 봉황이 바람 불면 돈대요. 오늘은 바람이 약하네요.",
+   "en": "The phoenix atop Yongbong Tower spins in the wind. Not much wind today."
+  },
+  {
+   "t": "용봉탑은 선배들이 성금을 모아 세운 거래요. 지날 때마다 고개가 숙여져요.",
+   "en": "Students pooled donations to build Yongbong Tower. I bow my head a little each time I pass."
+  },
+  {
+   "t": "민주길 5km를 다 걸어 봤어요. 갈래마다 분위기가 달라요.",
+   "en": "I've walked all 5 km of the Democracy Trail. Each branch has its own mood."
+  },
+  {
+   "t": "1980년 5월 18일 아침, 정문 앞에서 시작된 이야기를 여기선 다들 알아요.",
+   "en": "Everyone here knows the story that began at the main gate on the morning of May 18, 1980."
+  },
+  {
+   "t": "올봄에는 민주길 마라톤에 나가 봤어요. 5.18km라 숫자에 뜻이 있어요.",
+   "en": "This spring I ran the Democracy Trail race. It's 5.18 km, and the number means something."
+  },
+  {
+   "t": "용봉대동풀이 때는 공연 보다 보면 하루가 금방 가요.",
+   "en": "During the Yongbong Daedongpuri festival, a day of shows flies by."
+  },
+  {
+   "t": "멀리 보이는 산이 무등산이에요. 맑은 날엔 꽤 선명해요.",
+   "en": "That mountain in the distance is Mudeungsan. It's quite clear on sunny days."
+  },
+  {
+   "t": "학교 상징이 용과 봉황이고 동네 이름이 용봉동이에요. 딱 맞죠?",
+   "en": "The school symbols are a dragon and a phoenix, and the neighborhood is Yongbong-dong. Fits, right?"
+  },
+  {
+   "t": "가을에 느티나무 길 걸으면 교목이 왜 느티나무인지 알 것 같아요.",
+   "en": "Walking under the zelkovas in autumn, I get why it's the school tree."
+  },
+  {
+   "t": "후문 쪽 밥집 골목은 졸업한 선배들도 가끔 찾아온대요.",
+   "en": "I hear graduates still drop by the food alleys near the back gate."
+  },
+  {
+   "t": "뿌리가 1909년 농업학교래요. 생각보다 훨씬 오래된 학교예요.",
+   "en": "Its roots go back to an agricultural school in 1909. Much older than I thought."
+  },
+  {
+   "t": "여름밤에 봉지 벤치에 앉아 있으면 개구리 소리가 들려요.",
+   "en": "On summer nights, you can hear frogs from the Bongji benches."
+  }
+ ],
+ "near": [
+  {
+   "rx": "정보마루",
+   "t": "정보마루는 디지털 도서관이에요. 의자가 편해서 나가기 싫어져요.",
+   "en": "Jeongbo Maru is the digital library. The chairs are so comfy I never want to leave."
+  },
+  {
+   "rx": "중앙도서관|도서관 열람실",
+   "t": "도서관 열람석이 4,700석쯤 된대요. 그래도 시험 전날엔 꽉 차요.",
+   "en": "The libraries have about 4,700 seats. Still packed the night before exams."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부 앞을 지날 땐 혹시 장학금 공지 붙었나 한 번 봐요.",
+   "en": "Passing the University Headquarters, I always check for scholarship notices."
+  },
+  {
+   "rx": "민주마루|민주역사기념관",
+   "t": "이 근처는 민주길에서 꼭 들르는 곳이에요. 천천히 둘러보세요.",
+   "en": "This area is a must-stop on the Democracy Trail. Take your time."
+  },
+  {
+   "rx": "제1학생마루|제2학생마루",
+   "t": "학생마루 식당 메뉴판 앞에서 늘 3분은 고민해요.",
+   "en": "I always spend three minutes deciding at the Student Maru cafeteria menu."
+  },
+  {
+   "rx": "학사|생활관",
+   "t": "생활관에서 봉지까지 산책하는 게 저녁 루틴이에요.",
+   "en": "Walking from the dorm to Bongji is my evening routine."
+  },
+  {
+   "rx": "체육관|스포츠센터",
+   "t": "체육관 농구 코트는 저녁마다 예약 전쟁이에요.",
+   "en": "The gym basketball court is a booking battle every evening."
+  }
+ ]
+}
