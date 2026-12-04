@@ -247,3 +247,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
 ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["상추튀김", "Lettuce-wrapped fritters", "🥬", 1.16, 120], ["애호박찌개", "Zucchini stew", "🍲", 1.12, 180]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 한국학중앙연구원 문화유산 위키에 용봉관(1957)이 조적식 벽돌 건물, 미래교육관(1955)은 우수건축자산. 큰 신축은 유리, 나머지는 섞기(자료 적음)
+window.SCHOOL.facades = { mix: {brick:.5, ribbon:.35, stone:.1, glass:.05}, names: [["^용봉관$","brick"], ["미래교육관","brick"], ["대학본부","stone"], ["^중앙도서관$","stone"], ["교육융합관","glass"], ["G&R허브","glass"]], tint: {brick:"#ffffff"} };
