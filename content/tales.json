@@ -281,5 +281,20 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "n": "천문 동아리 별따오기",
+   "d": "1992년에 생겼다. 지역 축제에 망원경을 펴 두고 지나가는 사람들에게 별을 보여 준다.",
+   "en": {
+    "n": "Astronomy club Byulttaogi",
+    "d": "Founded in 1992. Members set up telescopes at local festivals and let passers-by look at the stars."
+   }
+  },
+  null
  ]
 }
