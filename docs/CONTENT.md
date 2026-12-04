@@ -23,3 +23,9 @@
 - 민주역사기념관(학군단 부속건물 자리, 2층, 옛 박물관 청석, 민주길 방문자센터): https://dhnews.co.kr/news/view/179522543866509
 - 5.18 기억의 정원(정문, 2026년 5월 18일 개원): https://dhnews.co.kr/news/view/1065592552782970
 - 동아리: http://press.cnumedia.jnu.ac.kr/news/articleView.html?idxno=21873 , http://press.cnumedia.jnu.ac.kr/news/articleView.html?idxno=11159
+
+## 씨앗에서 도시까지 (2026-12-04)
+- 농업 페스티벌(2026-10-28, 농생대 4호관 일원, 학생 연구 포스터 발표): 전남대학교 미디어포탈, 2026-11-04 보도 https://today.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=146&key=17732&page=1
+- 농생대 3, 4호관, 농업실습교육원, 농업전문창업보육센터 명칭: 전남대학교 공식 캠퍼스 안내 https://mba.jnu.ac.kr/mba_eng/20496/subview.do (게임 내 표기는 campus.json과 일치하도록 축약)
+- 원예생명공학 전공 및 실습 연구 배경: https://hort.jnu.ac.kr/sites/hort/index.do
+- 팀, 도시 텃밭 실험, 대사, 관찰 카드와 퀴즈는 게임 창작이다. 모든 방문은 건물 외부에서 진행한다. 실제 연구 결과나 시설 이용 안내가 아니다.
