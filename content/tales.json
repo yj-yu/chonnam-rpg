@@ -335,13 +335,15 @@
    "icon": "🪶",
    "n": "봉황 깃털",
    "d": "용봉탑 꼭대기 봉황이 바람에 돌다 떨군 깃털. 물론 그 봉황은 금속이다.",
+   "h": "바람에 빙글 도는 새가 앉은 탑 아래",
    "at": {
     "spot": "gate",
     "poi": "^용봉탑$"
    },
    "en": {
     "n": "Phoenix feather",
-    "d": "A feather the Yongbong Tower phoenix dropped while spinning in the wind. The phoenix is metal, of course."
+    "d": "A feather the Yongbong Tower phoenix dropped while spinning in the wind. The phoenix is metal, of course.",
+    "h": "Under the tower where a bird spins in the wind"
    }
   },
   {
@@ -349,12 +351,14 @@
    "icon": "🐲",
    "n": "용 비늘",
    "d": "용지 물가에서 반짝이는 비늘 한 장. 용이 정말 올라갔다는 증거일지도.",
+   "h": "용이 하늘로 올랐다는 연못가",
    "at": {
     "area": "^용지$"
    },
    "en": {
     "n": "Dragon scale",
-    "d": "A shiny scale by Yongji. Maybe proof the dragon really did rise."
+    "d": "A shiny scale by Yongji. Maybe proof the dragon really did rise.",
+    "h": "By the pond a dragon supposedly rose from"
    }
   },
   {
@@ -362,12 +366,14 @@
    "icon": "🐢",
    "n": "자라 모형",
    "d": "용지에 자라와 남생이가 산다는 걸 기억하라고 만든 작은 모형.",
+   "h": "등딱지 친구들이 산다는 연못 물가",
    "at": {
     "area": "^용지$"
    },
    "en": {
     "n": "Turtle figurine",
-    "d": "A little figure to remind you that turtles live in Yongji."
+    "d": "A little figure to remind you that turtles live in Yongji.",
+    "h": "At the water's edge where shelled friends live"
    }
   },
   {
@@ -375,12 +381,14 @@
    "icon": "🍂",
    "n": "느티나무 잎",
    "d": "학교 나무 느티나무 잎. 녹색 교색과 딱 어울린다.",
+   "h": "온갖 나무가 모여 그늘진 숲",
    "at": {
     "area": "^수목원$"
    },
    "en": {
     "n": "Zelkova leaf",
-    "d": "A leaf from the school tree. A perfect match for the school's green."
+    "d": "A leaf from the school tree. A perfect match for the school's green.",
+    "h": "A shady grove where all kinds of trees gather"
    }
   },
   {
@@ -388,13 +396,15 @@
    "icon": "🌼",
    "n": "오월 꽃 한 송이",
    "d": "해마다 5월 5.18광장에 놓이는 꽃 한 송이.",
+   "h": "오월이면 꽃이 놓이는 넓은 광장",
    "at": {
     "area": "^5\\.18광장$",
     "spot": "square"
    },
    "en": {
     "n": "A May flower",
-    "d": "A single flower laid in May 18 Square every May."
+    "d": "A single flower laid in May 18 Square every May.",
+    "h": "The wide square where flowers are laid every May"
    }
   },
   {
@@ -402,12 +412,14 @@
    "icon": "🗺️",
    "n": "민주길 스탬프",
    "d": "민주길 열한 곳을 다 걸으면 채워지는 도장 한 칸.",
+   "h": "열한 곳 길의 방문 도장을 찍는 기념관",
    "at": {
     "near": "^민주역사기념관$"
    },
    "en": {
     "n": "Democracy Trail stamp",
-    "d": "One square on the card you fill by walking all eleven places on the trail."
+    "d": "One square on the card you fill by walking all eleven places on the trail.",
+    "h": "The memorial hall that stamps the eleven-stop road"
    }
   },
   {
@@ -415,12 +427,14 @@
    "icon": "🏃",
    "n": "5.18km 배번표",
    "d": "민주길을 달린 첫 캠퍼스 마라톤 배번표.",
+   "h": "열한 곳 길을 걷다 꼭 들르는 쉼터",
    "at": {
     "near": "^민주마루$"
    },
    "en": {
     "n": "5.18 km race bib",
-    "d": "A bib from the first campus marathon along the Democracy Trail."
+    "d": "A bib from the first campus marathon along the Democracy Trail.",
+    "h": "The rest stop every walker on the eleven-stop road visits"
    }
   },
   {
@@ -428,12 +442,14 @@
    "icon": "🪪",
    "n": "홍도 출입증",
    "d": "홍도와 백도를 오가는 사람의 필수품. 학교 밖 손님도 많은 도서관이다.",
+   "h": "책이 많아 밖에서도 손님이 오는 도서관",
    "at": {
     "near": "^중앙도서관$"
    },
    "en": {
     "n": "Hongdo pass",
-    "d": "Essential for anyone shuttling between Hongdo and Baekdo. Plenty of outside visitors use this library too."
+    "d": "Essential for anyone shuttling between Hongdo and Baekdo. Plenty of outside visitors use this library too.",
+    "h": "A library so full of books outsiders come too"
    }
   },
   {
@@ -441,12 +457,14 @@
    "icon": "🪨",
    "n": "옛 박물관 청석",
    "d": "헐린 옛 박물관 벽에서 나와 기념관 벽으로 옮겨 간 푸른 돌.",
+   "h": "헐린 건물의 푸른 돌을 다시 붙인 벽",
    "at": {
     "near": "^민주역사기념관$"
    },
    "en": {
     "n": "Old museum blue stone",
-    "d": "Blue stone from the old museum's walls, moved onto the memorial hall."
+    "d": "Blue stone from the old museum's walls, moved onto the memorial hall.",
+    "h": "A wall rebuilt with blue stones from a torn-down hall"
    }
   },
   {
@@ -454,12 +472,14 @@
    "icon": "🧸",
    "n": "용비 봉비 열쇠고리",
    "d": "용과 봉황 캐릭터 용비와 봉비가 나란히 달린 열쇠고리.",
+   "h": "학생 밥상이 차려지는 첫 번째 마루",
    "at": {
     "near": "^제1학생마루$"
    },
    "en": {
     "n": "Yongbi and Bongbi keyring",
-    "d": "A keyring with the dragon and phoenix characters, Yongbi and Bongbi, side by side."
+    "d": "A keyring with the dragon and phoenix characters, Yongbi and Bongbi, side by side.",
+    "h": "The first of the halls where students eat"
    }
   },
   {
@@ -467,13 +487,15 @@
    "icon": "🎤",
    "n": "가요제 악보",
    "d": "용봉대동풀이 봉지 무대에서 불린 창작곡 악보. 용봉가요제는 2012년에 40회를 맞았다.",
+   "h": "축제 무대가 서는 짝꿍 연못가",
    "at": {
     "area": "^봉지$",
     "spot": "pond"
    },
    "en": {
     "n": "Song festival sheet music",
-    "d": "Sheet music for an original song from the Bongji festival stage. The Yongbong Song Festival marked its 40th edition in 2012."
+    "d": "Sheet music for an original song from the Bongji festival stage. The Yongbong Song Festival marked its 40th edition in 2012.",
+    "h": "By the twin pond where the festival stage goes up"
    }
   },
   {
@@ -481,12 +503,14 @@
    "icon": "📋",
    "n": "새싹 관찰 카드",
    "d": "가상의 텃밭 프로젝트에서 모종의 잎과 높이를 기록하는 게임 수집 카드. 실제 연구 기록은 아니다.",
+   "h": "모종 관찰이 시작되는 농대 건물 곁",
    "at": {
     "near": "^농생대 4호관$"
    },
    "en": {
     "n": "Seedling observation card",
-    "d": "A game collectible for recording seedling leaves and height in an imaginary garden project. Not an actual research record."
+    "d": "A game collectible for recording seedling leaves and height in an imaginary garden project. Not an actual research record.",
+    "h": "Beside the farm college building where seedling notes begin"
    }
   }
  ],
@@ -507,6 +531,10 @@
     "가운데 작은 섬 보이지? 물가엔 자라랑 남생이도 살아. 놀래키지 말고 가만히 봐.",
     "봉지랑 용봉탑까지 이어 걸어 봐. 용 이야기가 다 거기 있어."
    ],
+   "after": [
+    "수목원까지 다녀왔군요. 용지에서 시작해 나무 그늘에서 끝나니 딱 제 아침 산책 길이에요.",
+    "늦가을에 한 번 더 와 봐요. 느티나무가 물들면 연못에 비친 것까지 두 배로 고와요."
+   ],
    "en": {
     "n": "Neighbor on a Yongji walk",
     "role": "A Yongbong-dong resident who circles Yongji pond every morning",
@@ -515,6 +543,10 @@
      "They started digging this pond in 1969 along with the sports field. People said a school needs a pond for its dragon to rise.",
      "See the little island in the middle? Soft-shelled turtles and pond turtles live by the edge. Don't startle them, just watch.",
      "Walk on to Bongji and the Yongbong Tower. The whole dragon story is out there."
+    ],
+    "after": [
+     "You made it to the arboretum. Starting at Yongji and ending in the shade, that's my morning walk exactly.",
+     "Come again in late autumn. When the zelkovas turn, the pond reflects double the color."
     ]
    }
   },
@@ -534,6 +566,10 @@
     "기념관 바깥벽 푸른 돌은 헐린 옛 박물관에서 옮겨 온 청석이에요. 손으로 한번 만져 보세요.",
     "정문에서 시작하는 정의의 길부터 걸어 보세요. 다 돌면 스탬프 한 칸이 채워져요."
    ],
+   "after": [
+    "민주마루까지 다 걸으셨네요. 오늘 걸은 다섯 곳은 민주길 열한 곳 가운데 일부예요.",
+    "5월에 다시 오시면 광장마다 꽃이 놓여 있어요. 같은 길인데 훨씬 천천히 걷게 돼요."
+   ],
    "en": {
     "n": "Minjugil guide club member",
     "role": "A student from the club that leads Democracy Trail walks",
@@ -542,6 +578,10 @@
      "On the morning of May 18, 1980, students faced martial law troops at the main gate. The trail links eleven places of memory.",
      "The blue stones on the outer wall came from the old museum that was torn down. Go ahead and touch them.",
      "Start with the Path of Justice from the main gate. Walk it all and a stamp box fills in."
+    ],
+    "after": [
+     "You walked all the way to Minju Maru. Those five stops are part of the eleven on the Democracy Road.",
+     "Come back in May and you'll find flowers laid in every square. Same road, but you'll walk it much slower."
     ]
    }
   },
@@ -560,6 +600,10 @@
     "고민 끝에 골라도 옆 사람 게 더 맛있어 보이는 건 왜일까요.",
     "아, 계산대 근처에 용비 봉비 열쇠고리 떨어진 거 봤어요. 용이랑 봉황이 나란히 달린 거요."
    ],
+   "after": [
+    "종합운동장까지 갔다 왔어? 나는 아직 오늘 점심도 못 골랐는데.",
+    "체육대회 날엔 저 운동장 응원 소리가 학생마루까지 들려. 그날은 메뉴 고민할 틈도 없어."
+   ],
    "en": {
     "n": "Student Maru menu ponderer",
     "role": "A freshman who always spends three minutes at the menu board",
@@ -567,6 +611,10 @@
      "Hang on, still choosing. Three minutes at the menu is standard.",
      "Why does the person next to me always seem to have picked the better dish?",
      "Oh, I saw a Yongbi and Bongbi keyring near the counter. The dragon and phoenix side by side."
+    ],
+    "after": [
+     "You went all the way to the stadium? I still haven't picked today's lunch.",
+     "On sports day the cheering carries all the way to the Student Maru. No time to agonize over the menu then."
     ]
    }
   },
@@ -613,6 +661,10 @@
     "약속 잡을 땐 인벤이라고만 해. 인문대 벤치. 사벤은 사범대 벤치고.",
     "출입증 하나 떨어진 거 봤는데, 주인 찾아 주든가 기념으로 갖든가 해."
    ],
+   "after": [
+    "다 돌고 왔구나. 나는 그동안 홍도에서 한 장 읽었어. 비긴 걸로 하자.",
+    "시험 기간엔 백도 창가가 명당이야. 너한테만 알려 주는 거다."
+   ],
    "en": {
     "n": "Hongdo regular",
     "role": "A senior who practically lives in the main library",
@@ -621,6 +673,10 @@
      "It has so many books that people from outside come too. The reading room seat is mine first, though.",
      "When making plans, just say Inben. The humanities bench. Saben is the education college bench.",
      "I saw a dropped library pass. Find the owner or keep it as a souvenir."
+    ],
+    "after": [
+     "You did the whole loop. I read one chapter at Hongdo meanwhile. Let's call it a tie.",
+     "During exams the window seats at Baekdo are prime real estate. You didn't hear it from me."
     ]
    }
   },
@@ -640,6 +696,10 @@
     "농생대 3호관과 농업실습교육원, 농업전문창업보육센터 바깥을 차례로 둘러봐요.",
     "실제로 식물이나 장비를 만질 필요는 없어요. 게임 속 관찰 카드만 찾아도 충분해요!"
    ],
+   "after": [
+    "포스터 완성까지 함께 걸어 줘서 고마워요. 빈칸으로 남긴 항목은 다음 관찰 때 채울 거예요.",
+    "가을 농업 페스티벌 무렵에 다시 와요. 그때 모종이 얼마나 컸는지 같이 재 봐요."
+   ],
    "en": {
     "n": "Student preparing a garden poster",
     "role": "Fictional character inspired by the agriculture festival",
@@ -648,6 +708,10 @@
      "Comparing one condition at a time makes it easier to understand what changed.",
      "Visit the outside of Agriculture and Life Sciences 3, the agricultural practice institute, and the agribusiness incubation center in turn.",
      "No need to touch real plants or equipment. Just find the observation card in the game!"
+    ],
+    "after": [
+     "Thanks for walking with us until the poster was done. We'll fill in the blanks at the next observation.",
+     "Come back around the autumn farm festival. We can measure how much the seedlings grew."
     ]
    }
   }

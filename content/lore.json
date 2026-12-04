@@ -218,5 +218,70 @@
    "say": "졸업 가운 입고 용봉탑 앞에서 찍는 사진이 여기선 국룰이에요.",
    "sayEn": "A gown photo in front of Yongbong Tower is the unwritten rule here."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "용봉탑 꼭대기 봉황이 내 쪽을 보고 멈춘다. 좋은 징조다.",
+    "en": "The phoenix atop Yongbong Tower stops spinning facing you. A good sign."
+   },
+   {
+    "t": "홍도에서 백도로 옮기자마자 빈자리가 난다.",
+    "en": "The moment you move from Hongdo to Baekdo, a seat opens up."
+   },
+   {
+    "t": "인벤에서 기다리는 친구가 오늘은 제시간에 온다.",
+    "en": "The friend you're waiting for at Inben shows up on time for once."
+   },
+   {
+    "t": "학생마루 메뉴판 앞에서 3분 안에 고른다. 그리고 그게 정답이다.",
+    "en": "You choose at the Student Maru menu board in under three minutes. And it's the right call."
+   },
+   {
+    "t": "봉지 물가를 한 바퀴 돌면 오후 수업 졸음이 달아난다.",
+    "en": "One lap around Bongji pond and the afternoon drowsiness is gone."
+   },
+   {
+    "t": "정보마루 의자에 앉아도 30분 만에 일어날 수 있는 날.",
+    "en": "Today you can sit in a Jeongbo Maru chair and actually get up after thirty minutes."
+   }
+  ],
+  "items": [
+   {
+    "i": "🐉",
+    "n": "용비 봉비 열쇠고리",
+    "en": {
+     "n": "Yongbi and Bongbi keyring"
+    }
+   },
+   {
+    "i": "🍃",
+    "n": "느티나무 잎 책갈피",
+    "en": {
+     "n": "Zelkova leaf bookmark"
+    }
+   },
+   {
+    "i": "🎵",
+    "n": "용봉가요제 악보",
+    "en": {
+     "n": "Yongbong Song Festival sheet music"
+    }
+   },
+   {
+    "i": "🪪",
+    "n": "홍도 출입증",
+    "en": {
+     "n": "Hongdo library pass"
+    }
+   },
+   {
+    "i": "🌷",
+    "n": "민주길 스탬프 카드",
+    "en": {
+     "n": "Democracy Road stamp card"
+    }
+   }
+  ]
+ }
 }
