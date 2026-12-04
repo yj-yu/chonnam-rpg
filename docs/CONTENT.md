@@ -14,3 +14,11 @@
 | 대표 축제 용봉대동풀이 | 위키트리 https://www.wikitree.co.kr/articles/1081015 (2026-12-03 확인) |
 
 학교 공식 연혁 페이지로 한 번 더 대조하면 좋다. 틀린 것을 찾으면 facts.json과 이 표를 같이 고친다.
+
+## 이야기 길(tales.json)
+이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처에 아래 공개 자료를 더해 새로 썼다. 문장은 옮기지 않았다. 실존 인물 이름이 붙은 장소는 쓰지 않았다.
+- 용지(1969년 착공, 1970년 완공, 풍수 이야기, 가운데 섬, 자라와 남생이): 전대신문 https://press.cnumedia.jnu.ac.kr/news/articleView.html?idxno=14952
+- 홍도와 백도, 인벤과 사벤, 봉지싸움 속설, 봉지 둘레 광장: 우만위키 https://tcatmon.com/wiki/전남대학교 (주제만 참고)
+- 용봉대동풀이 봉지 무대, 용봉가요제 2012년 40회: https://dhnews.co.kr/news/view/179511680518596
+- 민주역사기념관(학군단 부속건물 자리, 2층, 옛 박물관 청석, 민주길 방문자센터): https://dhnews.co.kr/news/view/179522543866509
+- 5.18 기억의 정원(정문, 2026년 5월 18일 개원): https://dhnews.co.kr/news/view/1065592552782970

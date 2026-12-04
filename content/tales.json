@@ -1,0 +1,150 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "yongbong",
+   "icon": "🐉",
+   "n": "용이 오르는 연못",
+   "intro": "학교 상징은 용과 봉황이고 동네 이름도 용봉동이다. 그래서인지 캠퍼스 연못도 하나는 용지, 하나는 봉지다. 두 연못과 탑을 이어 걸으며 전해 오는 말들을 들어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {"area": "^용지$"},
+     "n": "용지",
+     "t": "1969년 운동장 공사 때 함께 파기 시작해 이듬해 다 만든 연못이다. 학교 안에 연못이 있어야 용이 하늘로 오른다는 풍수 이야기가 계기였다고 전해진다. 가운데에 작은 섬이 떠 있다.",
+     "en": {"n": "Yongji Pond", "t": "Digging began in 1969 alongside the sports field and finished the next year. The story goes that a feng shui tip started it: a dragon needs a pond on campus to rise to the sky. A small island floats in the middle."}
+    },
+    {
+     "at": {"area": "^봉지$", "spot": "pond"},
+     "n": "봉지",
+     "t": "용지의 짝꿍 연못. 둘레 광장은 오래전부터 학생들이 모이는 자리였고, 축제 때는 무대가 선다. 신입생 OT 봉지싸움에서 이기면 연애운이 열린다는 말도 있지만, 아무도 장담은 안 한다.",
+     "en": {"n": "Bongji Pond", "t": "Yongji's partner pond. The plaza around it has long been where students gather, and festival stages go up here. Some say winning the freshman orientation pond game brings luck in love, but nobody will promise it."}
+    },
+    {
+     "at": {"spot": "gate", "poi": "^용봉탑$"},
+     "n": "용봉탑",
+     "t": "1978년 학생들이 의견과 성금을 모아 세운 13m 넘는 탑. 꼭대기 봉황은 바람이 불면 빙글 돈다. 2020년 새 봉황으로 바꿨고 원래 봉황은 박물관에서 쉬고 있다.",
+     "en": {"n": "Yongbong Tower", "t": "A tower over 13 m tall, raised in 1978 with students' ideas and donations. The phoenix on top turns when the wind blows. It was replaced in 2020, and the original phoenix now rests in the museum."}
+    },
+    {
+     "at": {"area": "^수목원$"},
+     "n": "수목원",
+     "t": "학교 나무 느티나무를 비롯해 온갖 나무가 모인 곳. 용도 봉황도 결국 쉬어 갈 그늘은 필요하다.",
+     "en": {"n": "Arboretum", "t": "Home to the school tree, the zelkova, and many others. Even a dragon and a phoenix need some shade to rest in."}
+    }
+   ],
+   "quiz": {
+    "q": "용봉탑 꼭대기에 있는 새는 무엇일까요?",
+    "o": ["봉황", "독수리", "학"],
+    "a": 0,
+    "en": {"q": "What bird sits on top of Yongbong Tower?", "o": ["A phoenix", "An eagle", "A crane"]}
+   },
+   "en": {"n": "Where the Dragon Rises", "intro": "The school symbols are the dragon and the phoenix, and even the neighborhood is called Yongbong-dong. So one campus pond is Yongji, dragon pond, and the other Bongji, phoenix pond. Walk the two ponds and the tower and hear what people say."}
+  },
+  {
+   "id": "minju",
+   "icon": "🕯️",
+   "n": "민주길 한 자락",
+   "intro": "5.18 40주년이던 2020년 5월 18일, 캠퍼스를 도는 5km '민주길'이 열렸다. 그 가운데 정문에서 출발하는 정의의 길을 따라 기억의 자리를 찾아가자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {"c": [3.9, 500.3]},
+     "n": "정문",
+     "t": "1980년 5월 18일 아침, 이 문 앞에서 학생들이 계엄군과 맞섰다. 5.18민주화운동이 시작된 자리로 기록된다. 2026년 5월에는 정문 곁에 '5.18 기억의 정원'이 문을 열었다.",
+     "en": {"n": "Main Gate", "t": "On the morning of May 18, 1980, students faced martial law troops in front of this gate. It is recorded as where the May 18 Democratic Uprising began. In May 2026 the May 18 Memory Garden opened beside it."}
+    },
+    {
+     "at": {"area": "^5\\.18광장$", "spot": "square"},
+     "n": "5.18광장",
+     "t": "해마다 5월이면 이 광장에서 추모 행사가 열린다. 평소엔 그냥 지나가는 길이지만 5월에는 걸음이 저절로 느려진다.",
+     "en": {"n": "May 18 Square", "t": "Every May, memorial events are held in this square. On ordinary days it's just a path, but in May your steps slow down on their own."}
+    },
+    {
+     "at": {"area": "^오월열사 기억정원$", "poi": "^용봉열사 추모의 벽$"},
+     "n": "오월열사 기억정원",
+     "t": "오월에 스러진 학교 사람들을 기억하는 작은 정원. 민주길은 이런 자리 열한 곳을 잇는다.",
+     "en": {"n": "May Martyrs Memorial Garden", "t": "A small garden remembering members of the school lost in May. The Democracy Trail links eleven places like this."}
+    },
+    {
+     "at": {"near": "^민주역사기념관$"},
+     "n": "민주역사기념관",
+     "t": "학군단 부속건물 자리에 2층으로 지은 기념관. 바깥벽에는 헐린 옛 박물관의 청석을 다시 붙였다. 민주길 방문자센터 노릇도 한다.",
+     "en": {"n": "Democracy History Memorial Hall", "t": "A two story hall built where an ROTC annex once stood. Its outer wall reuses the blue stone from the demolished old museum. It also serves as the Democracy Trail visitor center."}
+    },
+    {
+     "at": {"near": "^민주마루$"},
+     "n": "민주마루",
+     "t": "민주길을 걷다 보면 꼭 들르게 되는 곳. 2026년 봄에는 이 길을 따라 달리는 첫 캠퍼스 마라톤도 열렸다. 짧은 코스가 정확히 5.18km다.",
+     "en": {"n": "Minju Maru", "t": "A place everyone stops at along the Democracy Trail. In spring 2026 the first campus marathon ran along this route, and the short course is exactly 5.18 km."}
+    }
+   ],
+   "quiz": {
+    "q": "2026년 첫 캠퍼스 마라톤의 짧은 코스 길이는?",
+    "o": ["5.18km", "5km", "10km"],
+    "a": 0,
+    "en": {"q": "How long was the short course of the first campus marathon in 2026?", "o": ["5.18 km", "5 km", "10 km"]}
+   },
+   "en": {"n": "A Stretch of the Democracy Trail", "intro": "On May 18, 2020, the uprising's 40th anniversary, a 5 km Democracy Trail opened around campus. Follow the Path of Justice from the main gate to the places of memory."}
+  },
+  {
+   "id": "jeondae",
+   "icon": "📚",
+   "n": "홍도에서 인벤까지",
+   "intro": "전대 사람들은 도서관을 색으로 부르고 벤치에도 줄임말을 붙인다. 공부하고, 쉬고, 밥 먹는 하루를 전대식 이름으로 따라가 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {"near": "^중앙도서관$"},
+     "n": "홍도",
+     "t": "중앙도서관 본관을 학생들은 홍도라 부르고, 별관은 백도라 부른다. 책이 워낙 많아 학교 밖 사람들도 자주 찾는다.",
+     "en": {"n": "Hongdo Library", "t": "Students call the main Central Library building Hongdo and the annex Baekdo. It has so many books that plenty of visitors from outside come too."}
+    },
+    {
+     "at": {"near": "^정보마루$"},
+     "n": "정보마루",
+     "t": "2021년 문을 연 디지털 도서관. 의자가 너무 편해서 '30분만 있다 가야지'가 세 시간이 된다.",
+     "en": {"n": "Jeongbo Maru", "t": "A digital library opened in 2021. The chairs are so comfortable that 'just thirty minutes' turns into three hours."}
+    },
+    {
+     "at": {"area": "^인문대 벤치$", "near": "^인문대 1호관$"},
+     "n": "인벤",
+     "t": "인문대 벤치를 줄여 인벤. 약속 장소로 이만한 게 없다. 사범대 벤치는 사벤, 이 학교는 벤치에도 이름이 있다.",
+     "en": {"n": "Inben", "t": "Short for the Humanities benches, Inben is the go-to meeting spot. The Education benches are Saben. At this school even benches have names."}
+    },
+    {
+     "at": {"near": "^제1학생마루$"},
+     "n": "제1학생마루",
+     "t": "학생 식당 메뉴판 앞에서 3분은 고민하게 되는 곳. 고민 끝에 고른 메뉴가 옆 사람 것보다 맛있어 보이지 않는 날은 드물다.",
+     "en": {"n": "Student Hall 1", "t": "Where you spend three minutes staring at the cafeteria menu. Rare is the day your final pick doesn't look worse than your neighbor's."}
+    },
+    {
+     "at": {"spot": "field", "area": "^전남대종합운동장$"},
+     "n": "종합운동장",
+     "t": "용봉대동풀이 무렵이면 캠퍼스 전체가 들썩이고, 체육대회 날엔 이 운동장이 응원 소리로 꽉 찬다. 용지를 파던 해에 함께 공사를 시작한 운동장이기도 하다.",
+     "en": {"n": "Sports Ground", "t": "Around the Yongbong Daedong-puri festival the whole campus buzzes, and on sports day this ground fills with cheers. Its construction started the same year Yongji was dug."}
+    }
+   ],
+   "quiz": {
+    "q": "전남대 학생들이 중앙도서관 본관을 부르는 별명은?",
+    "o": ["홍도", "백도", "인벤"],
+    "a": 0,
+    "en": {"q": "What do CNU students call the main Central Library building?", "o": ["Hongdo", "Baekdo", "Inben"]}
+   },
+   "en": {"n": "From Hongdo to Inben", "intro": "At Chonnam people name libraries by color and give benches nicknames. Follow a day of studying, resting and eating by its campus names."}
+  }
+ ],
+ "finds": [
+  {"id": "phoenix", "icon": "🪶", "n": "봉황 깃털", "d": "용봉탑 꼭대기 봉황이 바람에 돌다 떨군 깃털. 물론 그 봉황은 금속이다.", "at": {"spot": "gate", "poi": "^용봉탑$"}, "en": {"n": "Phoenix feather", "d": "A feather the Yongbong Tower phoenix dropped while spinning in the wind. The phoenix is metal, of course."}},
+  {"id": "scale", "icon": "🐲", "n": "용 비늘", "d": "용지 물가에서 반짝이는 비늘 한 장. 용이 정말 올라갔다는 증거일지도.", "at": {"area": "^용지$"}, "en": {"n": "Dragon scale", "d": "A shiny scale by Yongji. Maybe proof the dragon really did rise."}},
+  {"id": "turtle", "icon": "🐢", "n": "자라 모형", "d": "용지에 자라와 남생이가 산다는 걸 기억하라고 만든 작은 모형.", "at": {"area": "^용지$"}, "en": {"n": "Turtle figurine", "d": "A little figure to remind you that turtles live in Yongji."}},
+  {"id": "zelkova", "icon": "🍂", "n": "느티나무 잎", "d": "학교 나무 느티나무 잎. 녹색 교색과 딱 어울린다.", "at": {"area": "^수목원$"}, "en": {"n": "Zelkova leaf", "d": "A leaf from the school tree. A perfect match for the school's green."}},
+  {"id": "carnation", "icon": "🌼", "n": "오월 꽃 한 송이", "d": "해마다 5월 5.18광장에 놓이는 꽃 한 송이.", "at": {"area": "^5\\.18광장$", "spot": "square"}, "en": {"n": "A May flower", "d": "A single flower laid in May 18 Square every May."}},
+  {"id": "trailstamp", "icon": "🗺️", "n": "민주길 스탬프", "d": "민주길 열한 곳을 다 걸으면 채워지는 도장 한 칸.", "at": {"near": "^민주역사기념관$"}, "en": {"n": "Democracy Trail stamp", "d": "One square on the card you fill by walking all eleven places on the trail."}},
+  {"id": "bib", "icon": "🏃", "n": "5.18km 배번표", "d": "민주길을 달린 첫 캠퍼스 마라톤 배번표.", "at": {"near": "^민주마루$"}, "en": {"n": "5.18 km race bib", "d": "A bib from the first campus marathon along the Democracy Trail."}},
+  {"id": "libcard", "icon": "🪪", "n": "홍도 출입증", "d": "홍도와 백도를 오가는 사람의 필수품. 학교 밖 손님도 많은 도서관이다.", "at": {"near": "^중앙도서관$"}, "en": {"n": "Hongdo pass", "d": "Essential for anyone shuttling between Hongdo and Baekdo. Plenty of outside visitors use this library too."}},
+  {"id": "bluestone", "icon": "🪨", "n": "옛 박물관 청석", "d": "헐린 옛 박물관 벽에서 나와 기념관 벽으로 옮겨 간 푸른 돌.", "at": {"near": "^민주역사기념관$"}, "en": {"n": "Old museum blue stone", "d": "Blue stone from the old museum's walls, moved onto the memorial hall."}},
+  {"id": "yongbi", "icon": "🧸", "n": "용비 봉비 열쇠고리", "d": "용과 봉황 캐릭터 용비와 봉비가 나란히 달린 열쇠고리.", "at": {"near": "^제1학생마루$"}, "en": {"n": "Yongbi and Bongbi keyring", "d": "A keyring with the dragon and phoenix characters, Yongbi and Bongbi, side by side."}},
+  {"id": "songsheet", "icon": "🎤", "n": "가요제 악보", "d": "용봉대동풀이 봉지 무대에서 불린 창작곡 악보. 용봉가요제는 2012년에 40회를 맞았다.", "at": {"area": "^봉지$", "spot": "pond"}, "en": {"n": "Song festival sheet music", "d": "Sheet music for an original song from the Bongji festival stage. The Yongbong Song Festival marked its 40th edition in 2012."}}
+ ]
+}
