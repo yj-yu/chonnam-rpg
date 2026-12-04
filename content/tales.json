@@ -283,9 +283,23 @@
   }
  ],
  "clubs": [
+  {
+   "n": "밴드 동아리 선율",
+   "d": "악기를 처음 잡는 사람도 받아 준다. 정기 공연이 서른아홉 번째를 넘겼다.",
+   "en": {
+    "n": "Seonyul band club",
+    "d": "Beginners who have never held an instrument are welcome. Their regular concerts have passed the thirty-ninth."
+   }
+  },
   null,
-  null,
-  null,
+  {
+   "n": "사진예술연구회 ZOOM",
+   "d": "봄과 가을에 '5월전', '11월전'을 연다. 신입에게는 필름카메라를 먼저 권한다.",
+   "en": {
+    "n": "ZOOM Photo Art Society",
+    "d": "They hold a May show and a November show every year, and they nudge newcomers toward film cameras first."
+   }
+  },
   null,
   {
    "n": "천문 동아리 별따오기",

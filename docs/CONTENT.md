@@ -22,3 +22,4 @@
 - 용봉대동풀이 봉지 무대, 용봉가요제 2012년 40회: https://dhnews.co.kr/news/view/179511680518596
 - 민주역사기념관(학군단 부속건물 자리, 2층, 옛 박물관 청석, 민주길 방문자센터): https://dhnews.co.kr/news/view/179522543866509
 - 5.18 기억의 정원(정문, 2026년 5월 18일 개원): https://dhnews.co.kr/news/view/1065592552782970
+- 동아리: http://press.cnumedia.jnu.ac.kr/news/articleView.html?idxno=21873 , http://press.cnumedia.jnu.ac.kr/news/articleView.html?idxno=11159
