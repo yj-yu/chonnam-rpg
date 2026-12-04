@@ -146,5 +146,140 @@
   {"id": "bluestone", "icon": "🪨", "n": "옛 박물관 청석", "d": "헐린 옛 박물관 벽에서 나와 기념관 벽으로 옮겨 간 푸른 돌.", "at": {"near": "^민주역사기념관$"}, "en": {"n": "Old museum blue stone", "d": "Blue stone from the old museum's walls, moved onto the memorial hall."}},
   {"id": "yongbi", "icon": "🧸", "n": "용비 봉비 열쇠고리", "d": "용과 봉황 캐릭터 용비와 봉비가 나란히 달린 열쇠고리.", "at": {"near": "^제1학생마루$"}, "en": {"n": "Yongbi and Bongbi keyring", "d": "A keyring with the dragon and phoenix characters, Yongbi and Bongbi, side by side."}},
   {"id": "songsheet", "icon": "🎤", "n": "가요제 악보", "d": "용봉대동풀이 봉지 무대에서 불린 창작곡 악보. 용봉가요제는 2012년에 40회를 맞았다.", "at": {"area": "^봉지$", "spot": "pond"}, "en": {"n": "Song festival sheet music", "d": "Sheet music for an original song from the Bongji festival stage. The Yongbong Song Festival marked its 40th edition in 2012."}}
+ ],
+ "folks": [
+  {
+   "id": "yongji_neighbor",
+   "icon": "🐢",
+   "n": "용지 산책하는 동네 어르신",
+   "role": "아침마다 용지를 한 바퀴 도는 용봉동 주민",
+   "at": {
+    "area": "^용지$"
+   },
+   "trail": "yongbong",
+   "find": "turtle",
+   "lines": [
+    "허허, 학생도 산책 나왔나. 천천히 걸어.",
+    "이 연못이 1969년에 운동장 공사랑 같이 파기 시작한 거래. 학교에 연못이 있어야 용이 오른다는 말이 있었다지.",
+    "가운데 작은 섬 보이지? 물가엔 자라랑 남생이도 살아. 놀래키지 말고 가만히 봐.",
+    "봉지랑 용봉탑까지 이어 걸어 봐. 용 이야기가 다 거기 있어."
+   ],
+   "en": {
+    "n": "Neighbor on a Yongji walk",
+    "role": "A Yongbong-dong resident who circles Yongji pond every morning",
+    "lines": [
+     "Ha, out for a walk too? Take it slow.",
+     "They started digging this pond in 1969 along with the sports field. People said a school needs a pond for its dragon to rise.",
+     "See the little island in the middle? Soft-shelled turtles and pond turtles live by the edge. Don't startle them, just watch.",
+     "Walk on to Bongji and the Yongbong Tower. The whole dragon story is out there."
+    ]
+   }
+  },
+  {
+   "id": "minju_guide",
+   "icon": "🕊️",
+   "n": "민주길 해설 동아리",
+   "role": "민주길 걷기 안내를 맡은 동아리 학생",
+   "at": {
+    "near": "^민주역사기념관$"
+   },
+   "trail": "minju",
+   "find": "trailstamp",
+   "lines": [
+    "민주길 걸으러 오셨어요? 여기가 방문자센터 노릇도 해요.",
+    "1980년 5월 18일 아침, 정문 앞에서 학생들이 계엄군과 맞섰어요. 민주길은 그 기억의 자리 열한 곳을 이어요.",
+    "기념관 바깥벽 푸른 돌은 헐린 옛 박물관에서 옮겨 온 청석이에요. 손으로 한번 만져 보세요.",
+    "정문에서 시작하는 정의의 길부터 걸어 보세요. 다 돌면 스탬프 한 칸이 채워져요."
+   ],
+   "en": {
+    "n": "Minjugil guide club member",
+    "role": "A student from the club that leads Democracy Trail walks",
+    "lines": [
+     "Here to walk the Democracy Trail? This place doubles as the visitor center.",
+     "On the morning of May 18, 1980, students faced martial law troops at the main gate. The trail links eleven places of memory.",
+     "The blue stones on the outer wall came from the old museum that was torn down. Go ahead and touch them.",
+     "Start with the Path of Justice from the main gate. Walk it all and a stamp box fills in."
+    ]
+   }
+  },
+  {
+   "id": "maru_fresh",
+   "icon": "🍚",
+   "n": "학생마루 메뉴 고민러",
+   "role": "식당 메뉴판 앞에서 늘 3분을 쓰는 새내기",
+   "at": {
+    "near": "^제1학생마루$"
+   },
+   "trail": "jeondae",
+   "find": "yongbi",
+   "lines": [
+    "잠깐만요, 아직 고르는 중이에요. 메뉴판 앞에선 3분은 기본이에요.",
+    "고민 끝에 골라도 옆 사람 게 더 맛있어 보이는 건 왜일까요.",
+    "아, 계산대 근처에 용비 봉비 열쇠고리 떨어진 거 봤어요. 용이랑 봉황이 나란히 달린 거요."
+   ],
+   "en": {
+    "n": "Student Maru menu ponderer",
+    "role": "A freshman who always spends three minutes at the menu board",
+    "lines": [
+     "Hang on, still choosing. Three minutes at the menu is standard.",
+     "Why does the person next to me always seem to have picked the better dish?",
+     "Oh, I saw a Yongbi and Bongbi keyring near the counter. The dragon and phoenix side by side."
+    ]
+   }
+  },
+  {
+   "id": "bongji_band",
+   "icon": "🎸",
+   "n": "봉지 무대 밴드 동아리",
+   "role": "용봉대동풀이 무대를 준비하는 밴드 보컬",
+   "at": {
+    "area": "^봉지$",
+    "spot": "pond"
+   },
+   "find": "songsheet",
+   "lines": [
+    "축제 땐 이 봉지 둘레에 무대가 서. 우리 밴드도 올라가!",
+    "여기서 용봉가요제가 열렸는데 2012년에 40회였대. 선배들 창작곡 악보가 아직 동아리방에 있어.",
+    "신입생 OT 봉지싸움에서 이기면 연애운이 열린다던데, 나는 졌어. 대신 노래가 늘었지.",
+    "악보 한 장이 바람에 날아갔어. 보이면 주워 줘. 그거 좋은 노래야."
+   ],
+   "en": {
+    "n": "Bongji stage band member",
+    "role": "The vocalist of a band getting ready for the Yongbong Daedongpuri stage",
+    "lines": [
+     "During the festival a stage goes up around Bongji. Our band plays too!",
+     "The Yongbong Song Festival was held here, and it hit its 40th edition in 2012. Seniors' original scores are still in our club room.",
+     "They say winning the Bongji fight at freshman orientation opens your love luck. I lost. My singing got better, though.",
+     "One sheet of music blew away. If you see it, grab it. It's a good song."
+    ]
+   }
+  },
+  {
+   "id": "hongdo_regular",
+   "icon": "📚",
+   "n": "홍도 터줏대감",
+   "role": "중앙도서관 본관에 사는 듯한 4학년",
+   "at": {
+    "near": "^중앙도서관$"
+   },
+   "trail": "jeondae",
+   "find": "libcard",
+   "lines": [
+    "여기선 도서관을 홍도라고 불러. 본관이 홍도, 별관이 백도.",
+    "책이 워낙 많아서 학교 밖 사람들도 자주 와. 열람실 자리는 내가 먼저지만.",
+    "약속 잡을 땐 인벤이라고만 해. 인문대 벤치. 사벤은 사범대 벤치고.",
+    "출입증 하나 떨어진 거 봤는데, 주인 찾아 주든가 기념으로 갖든가 해."
+   ],
+   "en": {
+    "n": "Hongdo regular",
+    "role": "A senior who practically lives in the main library",
+    "lines": [
+     "Here we call the library Hongdo, the red library. The annex is Baekdo, the white library.",
+     "It has so many books that people from outside come too. The reading room seat is mine first, though.",
+     "When making plans, just say Inben. The humanities bench. Saben is the education college bench.",
+     "I saw a dropped library pass. Find the owner or keep it as a souvenir."
+    ]
+   }
+  }
  ]
 }
