@@ -17,10 +17,10 @@ window.SCHOOL = {
   "Gwangju campus"
  ],
  "start": [
-  114,
-  178
+  115,
+  207
  ],
- "yaw": -1.846,
+ "yaw": 2.856,
  "titles": [
   [
    1,
@@ -228,9 +228,12 @@ Object.assign(window.SCHOOL, {
 window.SCHOOL.landmarks = [
  {"id": "gate", "kind": "gate", "style": "parts", "at": [3.9, 500.3], "name": ["전남대학교 정문", "CNU Main Gate"], "plate": ["전남대학교", "CHONNAM NATIONAL UNIVERSITY"], "about": ["5·18 민주화운동이 시작된 곳이에요. 차도를 가로지르는 문 대신 양쪽 보도 위에 굵은 기둥과 평지붕을 얹은 문이 한 쌍 있고, 왼쪽에 위가 뚫린 가는 콘크리트 탑이 서 있어요.", "Where the May 18 Democratic Uprising began on the morning of 18 May 1980. Instead of spanning the road, a pair of flat-roofed portals on stout pillars covers the sidewalks, with a slim concrete tower, open at the top, on the left."], "w": 14, "parts": [{"t": "box", "s": [1.4, 5, 1.4], "p": [7.5, 2.5, 0], "c": "#d6ccb6", "m": 1}, {"t": "box", "s": [1.4, 5, 1.4], "p": [16.5, 2.5, 0], "c": "#d6ccb6", "m": 1}, {"t": "box", "s": [11, 0.7, 4], "p": [12, 5.35, 0], "c": "#e2dccd", "m": 1}, {"t": "plate", "s": [6, 0.55], "p": [12, 5.35, 2.02], "m": 1, "bg": "#e2dccd", "fg": "#2b3a5a"}, {"t": "box", "s": [1.5, 12, 1.5], "p": [-20, 6, 0], "c": "#cfcac0"}, {"t": "box", "s": [0.3, 4, 0.3], "p": [-20.6, 14, -0.6], "c": "#cfcac0"}, {"t": "box", "s": [0.3, 4, 0.3], "p": [-19.4, 14, -0.6], "c": "#cfcac0"}, {"t": "box", "s": [0.3, 4, 0.3], "p": [-20.6, 14, 0.6], "c": "#cfcac0"}, {"t": "box", "s": [0.3, 4, 0.3], "p": [-19.4, 14, 0.6], "c": "#cfcac0"}, {"t": "box", "s": [1.6, 0.4, 1.6], "p": [-20, 16.2, 0], "c": "#cfcac0"}, {"t": "box", "s": [1.6, 0.25, 1.6], "p": [-20, 12.1, 0], "c": "#bdb8ae"}, {"t": "box", "s": [5, 3, 4], "p": [21, 1.5, 4], "c": "#ecebe6"}, {"t": "box", "s": [5.8, 0.35, 4.8], "p": [21, 3.15, 4], "c": "#c9c9c4"}]},
  {"id": "m518", "kind": "stele", "at": [56.3, 462], "name": ["5·18 사적비", "May 18 Memorial Stone"], "about": ["5·18 민주화운동 사적지 제1호를 알리는 비석이에요.", "A stone marking Memorial Site No. 1 of the May 18 Democratic Uprising."], "plate": ["5·18 사적지 1호", "MAY 18 SITE No.1"]},
- {"id": "yongbong", "kind": "sculpture", "at": [122.7, 180.8], "name": ["용봉탑", "Yongbong Tower"], "about": ["학교 상징 용과 봉황의 이름을 딴 탑. 용봉은 전남대 곳곳에서 볼 수 있는 이름이에요.", "Named after the dragon and phoenix symbols. You will see 'Yongbong' all over CNU."], "style": "flame", "h": 9},
+ {"id": "yongbong", "kind": "obelisk", "at": [122.7, 180.8], "name": ["용봉탑", "Yongbong Tower"], "about": ["학교 상징 용과 봉황의 이름을 딴 탑. 용봉은 전남대 곳곳에서 볼 수 있는 이름이에요.", "Named after the dragon and phoenix symbols. You will see 'Yongbong' all over CNU."], "h": 12, "r": 1.1, "color": "#e5e0d5", "accent": "#ffd54a", "plate": ["용봉탑", "YONGBONG TOWER"]},
  {"id": "pagoda", "kind": "pagoda", "at": [228.3, 191.5], "name": ["청풍사지 5층석탑", "Cheongpungsa Stone Pagoda"], "about": ["박물관 뜰에 옮겨 놓은 고려 시대 석탑이에요.", "A Goryeo-era stone pagoda moved to the museum garden."], "floors": 5, "size": 0.8, "model": "models/landmarks/pagoda.json", "mh": 5},
- {"id": "clock", "kind": "clocktower", "at": [435.6, -216.8], "name": ["공과대 시계탑", "Engineering Clock Tower"], "about": ["공대생들의 약속 장소, 공과대 시계탑.", "The engineering students' meeting spot."], "h": 11, "r": 1.2}
+ {"id": "clock", "kind": "clocktower", "at": [435.6, -216.8], "name": ["공과대 시계탑", "Engineering Clock Tower"], "about": ["공대생들의 약속 장소, 공과대 시계탑.", "The engineering students' meeting spot."], "h": 11, "r": 1.2},
+ {"id": "yongji", "kind": "rock", "at": [455.5, 185.7], "name": ["용지 (봉지)", "Yongji Pond (Bongji)"], "about": ["전남대 대표 호수 용지(봉지)예요. 벚꽃 철과 가을 단풍 때 산책로와 벤치가 학생들로 붐벼요.", "Yongji (affectionately called Bongji), CNU's iconic campus pond framed by cherry-blossom walkways and benches."], "plate": ["용지 · 봉지", "YONGJI POND"], "w": 4.2, "h": 2.0},
+ {"id": "minjugil", "kind": "stele", "at": [119, 125], "name": ["5·18 민주길", "May 18 Democracy Trail"], "about": ["정문에서 용봉탑·용봉관·민주마루로 이어지는 5·18 민주화운동 역사 탐방로예요.", "The May 18 Democratic Uprising heritage trail linking the Main Gate, Yongbong Tower, Yongbong Hall, and Minju Maru."], "plate": ["5·18 민주길", "MAY 18 TRAIL"], "w": 2.2, "h": 2.8},
+ {"id": "hqflags", "kind": "flags", "at": [266, 128], "name": ["대학본부 광장 국기게양대", "Admin Plaza Flagpoles"], "about": ["대학본부 앞 광장에 나란히 선 국기·교기 게양대예요.", "Flagpoles standing in front of the University Administration plaza."], "n": 3, "h": 12, "gap": 3}
 ];
 
 /* shuttle-route: 교내 셔틀 노선(실제 교내 순환버스가 없어 게임에서 고른 정류장). shuttle 고리는 campus.json 차길 마디를 이은 것(school-routes.js가 CampusTraffic[loop]로 읽는다) */
