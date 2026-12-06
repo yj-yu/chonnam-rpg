@@ -279,6 +279,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "wayfinding_design",
+   "icon": "🧭",
+   "n": "용봉길 안내 디자인팀",
+   "d": "창작 역할. 새 건물 사이를 처음 걷는 사람을 위한 안내판을 설계한다.",
+   "color": "#36726a",
+   "xp": 180,
+   "en": {
+    "n": "Yongbong Wayfinding Design Team",
+    "d": "Fictional role. Design helpful signs for first-time visitors to the rebuilt campus halls."
+   },
+   "steps": [
+    {
+     "b": "중앙도서관",
+     "t": "방문객 눈높이로 안내문 조사(E)",
+     "say": "자료를 읽고 첫 방문객이 놓치기 쉬운 정보를 카드 세 장에 적는다. 약어보다 쉬운 말부터.",
+     "en": {
+      "t": "Research visitor-friendly directions (E)",
+      "say": "You write three cards with information newcomers might miss. Plain words before abbreviations."
+     }
+    },
+    {
+     "b": "인문대 2호관",
+     "t": "새 인문대 앞에서 읽기 쉬운 문구 구상(E)",
+     "say": "팀원이 묻는다. ‘한 번에 읽을 수 있을까?’ 안내 문구를 절반으로 줄여 본다.",
+     "en": {
+      "t": "Draft clear wording outside Humanities 2 (E)",
+      "say": "A teammate asks whether the sign can be read at a glance. You try cutting the text in half."
+     }
+    },
+    {
+     "b": "법전원 1호관",
+     "t": "새 법학관 앞에서 보행 안내 검토(E)",
+     "say": "모의 방문객이 다른 건물을 가리킨다. 팀은 화살표를 다시 그리고 쉬운 영어도 붙인다.",
+     "en": {
+      "t": "Review walking directions outside Law School 1 (E)",
+      "say": "A mock visitor points to the wrong building. The team redraws the arrow and adds plain English."
+     }
+    },
+    {
+     "b": "만들마루",
+     "t": "종이 안내판 시제품 검토(E)",
+     "say": "게임 속 종이 모형에 색을 칠한다. 색을 구별하지 않아도 방향을 알 수 있게 모양도 바꾼다.",
+     "en": {
+      "t": "Review a paper sign prototype at Maker Space (E)",
+      "say": "You color the fictional paper model and change its shapes so directions do not depend on color alone."
+     }
+    },
+    {
+     "b": "예술대 조형관",
+     "t": "모의 디자인 발표(E)",
+     "say": "팀원들이 서로 다른 방향에서 안내판을 읽어 본다. 마지막 수정 하나를 마치니 작은 아이디어가 길이 됐다.",
+     "en": {
+      "t": "Give a mock design presentation at Molding Hall (E)",
+      "say": "Teammates read the sign from different directions. One last revision turns a small idea into a useful guide."
+     }
+    }
+   ]
   }
  ]
 }

@@ -37,3 +37,10 @@
 | 1952-01-01 다섯 단과대학으로 출범, 1952-06-09 개교식, 1944년 광주의학전문학교, 외국인 학생 75개국 1,300여 명, 장서 190만여 권과 그룹 스터디룸 21개, 동물병원 2021-11-24 신축 개원과 수의사 40여 명 | 한국어 위키백과 「전남대학교」 https://ko.wikipedia.org/wiki/전남대학교 (2026-12-04 확인) |
 
 lore.json에 더한 near 대사 14개와 talk 4개는 지어낸 분위기 문장이다. 건물 이름은 campus.json(OpenStreetMap)을 따랐다.
+
+## 2026-12-07 용봉길 안내 디자인팀 및 개축 건물
+- 인문대학 2호관: 2025년 개축, 지상 6층 최고 25.2m. 대학 공식 보도 https://cnutoday.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=146&key=17502&page=17 및 연합뉴스 https://www.yna.co.kr/amp/view/AKR20251119063200054 대조.
+- 법학전문대학원 1호관: 2025년 개축, 지상 8층 최고 33.9m. 대학 공식 보도 https://today.jnu.ac.kr/webapp/web/hom/com/board/board.aspx?bbsMode=view&boardID=146&key=17489&page=25 및 연합뉴스 https://www.yna.co.kr/view/AKR20251105080100054 대조.
+- 외벽은 기존 절차적 brick(인문대)과 stone(법전원) 아틀라스로 근사. 보도 사진 및 시공사 사진 https://www.dongiltek.com/post/%EC%A0%84%EB%82%A8%EB%8C%80-%EB%B2%95%EC%A0%84%EC%9B%901%ED%98%B8%EA%B4%80 은 참고만 하고 이미지나 텍스처를 복제하지 않음. 최대 높이를 건물 전체에 적용하는 단순 근사이며 신축 윤곽, 창문별 형상, 옥상 단차, 출입구 미검증. 기존 OSM/고도 타일 및 건물 순서 보존. site.json 재생성 override와 생성 결과 동시 보정. OSM 신규 원본 및 Mapillary 재확인, 전체 재생성 미실행.
+- 만들마루 제조전문형 메이커스페이스 선정: 대학 공식 2026-06-16 https://today.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=146&key=17627&page=1 . 디자인학과 2026년 졸업전시: https://events.jnu.ac.kr/EventView.aspx?eventId=2331 및 https://today.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=174&key=5582 . 학교의 실제 활동을 참고하되 안내 디자인팀, 대사, 모의 방문 및 발표는 창작. 실제 행사 장소를 캠퍼스로 옮겼다고 주장하지 않음. 방문은 게임 외부 건물 카드에서 진행.
+- 학교 개요: https://ko.wikipedia.org/wiki/전남대학교 확인. 나무위키 원문 접근 실패, 인용하지 않음.

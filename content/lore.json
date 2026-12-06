@@ -175,6 +175,21 @@
    "rx": "^학생식당$",
    "t": "학생식당 창가 자리는 점심때 금방 차요. 햇볕 드는 자리라 밥이 더 맛있대요.",
    "en": "The cafeteria window seats fill up fast at lunch. People say food tastes better in the sun."
+  },
+  {
+   "rx": "^인문대 2호관$",
+   "t": "새 인문대 앞에서 안내문 시안을 읽어 보는 중이에요. 한 줄 줄였더니 훨씬 잘 보이네요.",
+   "en": "I'm reviewing a draft sign outside the new humanities hall. One less line makes it much easier to read."
+  },
+  {
+   "rx": "^법전원 1호관$",
+   "t": "처음 오는 친구한테 길을 설명해 봤는데, 건물 이름부터 알려 주는 게 좋겠어요.",
+   "en": "I tried giving a newcomer directions. Starting with the building name seems to help."
+  },
+  {
+   "rx": "^만들마루$",
+   "t": "종이 모형이라도 먼저 만들어 보면 화면에서는 안 보이던 문제가 보여요.",
+   "en": "Even a paper model can reveal problems you miss on a screen."
   }
  ],
  "seasons": [
