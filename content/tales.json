@@ -327,6 +327,80 @@
     "n": "From Seed to City",
     "intro": "Fictional quest: help an imaginary student team prepare an urban garden research poster for an agriculture festival. This is not a recreation of a real event schedule or facility operation."
    }
+  },
+  {
+   "id": "taebong",
+   "icon": "⛰️",
+   "n": "사라진 산, 태봉산",
+   "intro": "학교 남쪽 동네에는 태봉이라는 이름이 여기저기 붙어 있다. 그런데 정작 태봉산은 보이지 않는다. 이름만 남은 산의 행방을 따라가 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "area": "^태봉공원$"
+     },
+     "n": "태봉공원",
+     "t": "태봉은 왕실 아기의 태를 묻은 봉우리라는 뜻이다. 이 근처 작은 산에 1624년에 태어난 왕자 용성대군의 태실이 있었다.",
+     "en": {
+      "n": "Taebong Park",
+      "t": "Taebong means a peak where a royal baby's placenta was buried. A small hill near here held the placenta chamber of Prince Yongseong, born in 1624."
+     }
+    },
+    {
+     "at": {
+      "area": "^태봉초등학교$"
+     },
+     "n": "태봉초등학교",
+     "t": "1928년 가뭄이 들자 산에 묻힌 것 때문이라는 소문이 돌아 산을 파헤치는 소동이 났고, 그때 태실이 드러났다. 태 항아리와 태지석은 지금 광주역사민속박물관 야외에 있다.",
+     "en": {
+      "n": "Taebong Elementary School",
+      "t": "During a drought in 1928, rumors blamed something buried on the hill, and in the digging that followed the chamber was found. Its placenta jar and inscribed stone now stand outside the Gwangju History and Folk Museum."
+     }
+    },
+    {
+     "at": {
+      "near": "^북구청$"
+     },
+     "n": "북구청 앞",
+     "t": "태봉산은 1967년 무렵 시가지 개발로 깎여 사라졌다. 그 흙으로 조선 때부터 있던 큰 저수지 경양방죽을 메웠고, 산이 있던 자리에는 광주역이 들어섰다. 신안동에 그 사연을 적은 유래비가 서 있다.",
+     "en": {
+      "n": "In Front of Buk-gu Office",
+      "t": "Around 1967 the hill was cut away for urban development. Its soil filled Gyeongyang Reservoir, a large pond dating back to Joseon, and Gwangju Station was built where the hill had stood. A marker in Sinan-dong tells the story."
+     }
+    },
+    {
+     "at": {
+      "area": "^용지$"
+     },
+     "n": "용지",
+     "t": "산도 방죽도 사라진 동네에서 캠퍼스 연못은 아직 그대로다. 겨울이면 경양방죽에서 스케이트를 탔다는 어른들 이야기가 여기서는 조금 실감 난다.",
+     "en": {
+      "n": "Yongji Pond",
+      "t": "In a neighborhood that lost both its hill and its reservoir, the campus pond is still here. Elders' stories of skating on Gyeongyang Reservoir in winter feel a little more real by this water."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "깎인 태봉산의 흙은 어디에 쓰였을까?",
+    "o": [
+     "경양방죽을 메우는 데",
+     "운동장을 만드는 데",
+     "무등산 등산로에"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where did the soil from Taebong hill go?",
+     "o": [
+      "To fill Gyeongyang Reservoir",
+      "To build a sports field",
+      "To Mudeungsan trails"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Vanished Hill of Taebong",
+    "intro": "South of campus, the name Taebong is everywhere, yet there is no Taebong hill. Follow the trail of a hill that left only its name."
+   }
   }
  ],
  "finds": [
